@@ -1,0 +1,1178 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<title>WHITECRUST Finance Ltd | Personal Loans, Business Loans & Investments</title>
+	<meta name="description"
+		content="Whitecrust Finance is the preferred financial services marketplace in Africa empowering your financial journey. We offer financial support to individuals, small and medium enterprises with easy, fast and flexible access to Personal Loans & Business Loans, Working Capital and Investments Opportunities.">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Questrial:wght@400&family=Poppins:wght@400;500;600;700&display=swap"
+		rel="stylesheet">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+	<link rel="shortcut icon" href="./images/cropped-FAVicon-192x192.jpg">
+	<style>
+		:root {
+			--primary: #001f5a;
+			--secondary: #ba370c;
+			--text: #000;
+			--light-bg: #ededfc;
+			--white: #fff;
+			--highlight: rgba(177, 204, 255, 0.35);
+			--dark-bg: #030645;
+		}
+
+		* {
+			margin: 0;
+			padding: 0;
+			box-sizing: border-box;
+		}
+
+		body {
+			font-family: 'Questrial', sans-serif;
+			font-size: 16px;
+			line-height: 1.47;
+			color: var(--text);
+			overflow-x: hidden;
+		}
+
+		h1,
+		h2,
+		h3,
+		h4,
+		h5,
+		h6 {
+			font-family: 'Poppins', sans-serif;
+			font-weight: 700;
+		}
+
+		h1 {
+			font-size: clamp(34px, 5vw, 64px);
+			line-height: 1;
+			margin-bottom: 0.1em;
+		}
+
+		h2 {
+			font-size: clamp(25px, 4vw, 30px);
+			line-height: 1.17;
+		}
+
+		.container {
+			max-width: 1200px;
+			margin: 0 auto;
+			padding: 0 15px;
+		}
+
+		.row {
+			display: flex;
+			flex-wrap: wrap;
+			margin: 0 -15px;
+		}
+
+		.col-6 {
+			flex: 0 0 50%;
+			max-width: 50%;
+			padding: 0 15px;
+		}
+
+		.col-12 {
+			flex: 0 0 100%;
+			max-width: 100%;
+			padding: 0 15px;
+		}
+
+		.header {
+			background: var(--white);
+			padding: 1rem 0;
+			position: sticky;
+			top: 0;
+			z-index: 1000;
+			box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+		}
+
+		.nav {
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+		}
+
+		.logo {
+			flex-shrink: 0;
+		}
+
+		.logo img {
+			max-width: 260px;
+			height: auto;
+		}
+
+		.menu {
+			display: flex;
+			list-style: none;
+			gap: 1.5rem;
+			margin: 0;
+			padding: 0;
+			align-items: center;
+		}
+
+		.menu>li {
+			position: relative;
+		}
+
+		.menu a {
+			color: var(--text);
+			text-decoration: none;
+			font-weight: 600;
+			font-size: 16px;
+			line-height: 14px;
+			padding: 0.5rem 0;
+			display: block;
+			transition: color 0.3s;
+		}
+
+		.menu a:hover {
+			color: var(--secondary);
+		}
+
+		.dropdown {
+			position: relative;
+		}
+
+		.dropdown-menu {
+			position: absolute;
+			top: 100%;
+			left: 0;
+			background: var(--white);
+			min-width: 250px;
+			box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+			opacity: 0;
+			visibility: hidden;
+			transform: translateY(-10px);
+			transition: all 0.3s;
+			list-style: none;
+			padding: 1rem 0;
+			border-radius: 5px;
+			z-index: 10;
+		}
+
+		.dropdown:hover .dropdown-menu {
+			opacity: 1;
+			visibility: visible;
+			transform: translateY(0);
+		}
+
+		.dropdown-menu li {
+			margin: 0;
+		}
+
+		.dropdown-menu a {
+			padding: 0.5rem 1.5rem;
+			font-size: 14px;
+			font-weight: 500;
+			color: var(--text);
+		}
+
+		.dropdown-menu a:hover {
+			color: var(--secondary);
+			background: #f8f9fa;
+		}
+
+		.btn-primary {
+			background: #15185b;
+			color: var(--white);
+			padding: 0.75rem 1.5rem;
+			border: none;
+			border-radius: 9999px;
+			text-decoration: none;
+			font-weight: 700;
+			font-size: 1.125em;
+			transition: background 0.3s;
+			display: inline-flex;
+			align-items: center;
+			gap: 0.5rem;
+		}
+
+		.btn-primary:hover {
+			background: #09109c;
+		}
+
+		.hero {
+			background: var(--light-bg);
+			padding: 5rem 0;
+			position: relative;
+			overflow: hidden;
+			min-height: 600px;
+			display: flex;
+			align-items: center;
+			text-align: center;
+		}
+
+		.hero-content {
+			max-width: 800px;
+			margin: 0 auto;
+			position: relative;
+			z-index: 2;
+			color: var(--white);
+		}
+
+		.hero h1 {
+			margin-bottom: 1rem;
+			color: var(--white);
+		}
+
+		.hero .subtitle {
+			font-size: 14px;
+			font-weight: 700;
+			letter-spacing: 0.1em;
+			text-transform: uppercase;
+			margin-bottom: 1rem;
+			color: var(--white);
+		}
+
+		.hero .rotator {
+			font-size: 14px;
+			font-weight: 700;
+			letter-spacing: 0.1em;
+			text-transform: uppercase;
+			margin-bottom: 1rem;
+			min-height: 20px;
+			color: var(--white);
+		}
+
+		.hero-desc {
+			margin-bottom: 2rem;
+			font-size: 1.1rem;
+			color: var(--white);
+		}
+
+		.hero-actions {
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			gap: 2rem;
+			flex-wrap: wrap;
+		}
+
+		.hero-apps {
+			display: flex;
+			gap: 1rem;
+		}
+
+		.hero-apps img {
+			height: 47px;
+			transition: transform 0.3s;
+		}
+
+		.hero-apps img:hover {
+			transform: translateY(-2px);
+		}
+
+		.hero-carousel {
+			position: absolute;
+			top: 0;
+			left: 0;
+			width: 100%;
+			height: 100%;
+			overflow: hidden;
+			z-index: 1;
+		}
+
+		.hero-carousel-inner {
+			display: flex;
+			height: 100%;
+			transition: transform 0.5s ease;
+		}
+
+		.hero-carousel-item {
+			min-width: 100%;
+			height: 100%;
+			background-size: cover;
+			background-position: center;
+			position: relative;
+		}
+
+		.hero-carousel-item::before {
+			content: '';
+			position: absolute;
+			top: 0;
+			left: 0;
+			right: 0;
+			bottom: 0;
+			background: rgba(0, 0, 0, 0.6);
+		}
+
+		.news {
+			background: var(--dark-bg);
+			color: var(--white);
+			padding: 1.5rem 0;
+			position: relative;
+			overflow: hidden;
+		}
+
+		.news-header {
+			text-align: center;
+			margin-bottom: 1rem;
+		}
+
+		.news h2 {
+			font-size: 25px;
+			line-height: 1.2;
+			font-weight: 700;
+			color: var(--white);
+			display: inline-block;
+			padding: 0.5rem 1.5rem;
+			background: rgba(255, 255, 255, 0.1);
+			border-radius: 30px;
+		}
+
+		.news-marquee-container {
+			width: 100%;
+			overflow: hidden;
+			position: relative;
+		}
+
+		.news-marquee {
+			white-space: nowrap;
+			animation: marquee 40s linear infinite;
+			padding: 0.5rem 0;
+		}
+
+		.news-marquee span {
+			margin-right: 2rem;
+			font-size: 17px;
+			opacity: 0.8;
+			display: inline-block;
+			vertical-align: middle;
+		}
+
+		.news-marquee .dot {
+			width: 8px;
+			height: 8px;
+			background: rgba(255, 255, 255, 0.8);
+			border-radius: 50%;
+			margin: 0 1rem;
+			display: inline-block;
+			vertical-align: middle;
+		}
+
+		@keyframes marquee {
+			0% {
+				transform: translateX(100%);
+			}
+
+			100% {
+				transform: translateX(-100%);
+			}
+		}
+
+		.services {
+			padding: 5rem 0;
+			background: var(--white);
+		}
+
+		.services h2 {
+			text-align: center;
+			margin-bottom: 1rem;
+		}
+
+		.services p.subtitle {
+			text-align: center;
+			max-width: 600px;
+			margin: 0 auto 3rem;
+		}
+
+		.service-grid {
+			display: grid;
+			grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+			gap: 2rem;
+		}
+
+		.service-card {
+			position: relative;
+			height: 300px;
+			background-size: cover;
+			background-position: center;
+			border-radius: 10px;
+			overflow: hidden;
+			display: flex;
+			align-items: flex-end;
+			color: var(--white);
+			padding: 2rem;
+			transition: transform 0.3s;
+		}
+
+		.service-card:hover {
+			transform: translateY(-5px);
+		}
+
+		.service-card::before {
+			content: '';
+			position: absolute;
+			top: 0;
+			left: 0;
+			right: 0;
+			bottom: 0;
+			background: rgba(24, 27, 49, 0.65);
+		}
+
+		.service-card h3 {
+			position: relative;
+			z-index: 1;
+			font-size: 25px;
+		}
+
+		.loans {
+			padding: 5rem 0;
+			background: var(--white);
+		}
+
+		.loans h2 {
+			text-align: center;
+			margin-bottom: 1rem;
+			text-transform: uppercase;
+			font-weight: 700;
+		}
+
+		.loans .rotator {
+			text-align: center;
+			font-weight: 700;
+			letter-spacing: 0.1em;
+			margin-bottom: 1rem;
+			color: var(--text);
+		}
+
+		.loans-subtitle {
+			text-align: center;
+			margin-bottom: 3rem;
+		}
+
+		.loans-features {
+			display: grid;
+			grid-template-columns: repeat(2, 1fr);
+			gap: 1rem;
+			margin: 2rem 0;
+		}
+
+		.feature {
+			display: flex;
+			align-items: center;
+			padding: 0.5rem;
+		}
+
+		.feature i {
+			background: var(--secondary);
+			color: var(--white);
+			padding: 0.5rem;
+			border-radius: 50%;
+			margin-right: 1rem;
+			font-size: 20px;
+			width: 25px;
+			height: 25px;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+		}
+
+		.invest-section {
+			padding: 5rem 0;
+			background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+			color: var(--white);
+		}
+
+		.invest-row {
+			display: flex;
+			align-items: center;
+			gap: 2rem;
+		}
+
+		.invest-text h6 {
+			background: var(--primary);
+			padding: 0.5rem 1rem;
+			border-radius: 20px;
+			display: inline-block;
+			margin-bottom: 1rem;
+			font-size: 13px;
+			letter-spacing: 0.05em;
+		}
+
+		.steps-section {
+			padding: 5rem 0;
+		}
+
+		.steps h2 {
+			text-align: center;
+			margin-bottom: 3rem;
+		}
+
+		.steps-grid {
+			display: grid;
+			grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+			gap: 2rem;
+		}
+
+		.step {
+			text-align: center;
+			padding: 2rem;
+			border: 1px solid #ddd;
+			border-radius: 10px;
+			position: relative;
+			transition: transform 0.3s;
+		}
+
+		.step:hover {
+			transform: translateY(-5px);
+			box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+		}
+
+		.step-number {
+			background: var(--primary);
+			color: var(--white);
+			width: 50px;
+			height: 50px;
+			border-radius: 50%;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			margin: 0 auto 1rem;
+			font-size: 18px;
+			font-weight: bold;
+		}
+
+		.contact-section {
+			padding: 5rem 0;
+			background: var(--primary);
+			color: var(--white);
+		}
+
+		.contact h2 {
+			text-align: center;
+			margin-bottom: 3rem;
+		}
+
+		.contact-grid {
+			display: grid;
+			grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+			gap: 2rem;
+			justify-content: center;
+		}
+
+		.contact-item {
+			text-align: center;
+			padding: 1.5rem;
+			background: rgba(255, 255, 255, 0.1);
+			border-radius: 10px;
+		}
+
+		.contact-item i {
+			font-size: 2rem;
+			margin-bottom: 1rem;
+			color: var(--secondary);
+		}
+
+		.footer {
+			background: #0b0d26;
+			color: var(--white);
+			padding: 3rem 0 1rem;
+		}
+
+		.footer-grid {
+			display: grid;
+			grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+			gap: 2rem;
+			margin-bottom: 2rem;
+		}
+
+		.footer h3 {
+			margin-bottom: 1rem;
+			color: rgba(255, 255, 255, 0.9);
+			font-size: 17px;
+			text-transform: capitalize;
+		}
+
+		.footer ul {
+			list-style: none;
+		}
+
+		.footer a {
+			color: rgba(255, 255, 255, 0.9);
+			text-decoration: none;
+			display: block;
+			margin-bottom: 0.5rem;
+			font-size: 14px;
+			transition: color 0.3s;
+		}
+
+		.footer a:hover {
+			color: var(--secondary);
+		}
+
+		.social-icons {
+			display: flex;
+			gap: 1rem;
+			justify-content: center;
+			margin: 1rem 0;
+		}
+
+		.social-icons a {
+			font-size: 25px;
+			color: rgba(255, 255, 255, 0.9);
+			transition: color 0.3s;
+		}
+
+		.social-icons a:hover {
+			color: var(--secondary);
+		}
+
+		.footer-bottom {
+			border-top: 1px solid rgba(255, 255, 255, 0.25);
+			padding-top: 2rem;
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+			flex-wrap: wrap;
+			gap: 1rem;
+			font-size: 14px;
+		}
+
+		.footer-bottom a {
+			color: rgba(255, 255, 255, 0.5);
+		}
+
+		.footer-bottom a:hover {
+			color: var(--secondary);
+		}
+
+		/* Mobile Menu */
+		.mobile-menu-toggle {
+			display: none;
+			font-size: 1.5rem;
+			cursor: pointer;
+		}
+
+		/* Responsive Styles */
+		@media (max-width: 992px) {
+			.hero-carousel {
+				width: 100%;
+			}
+			
+			.hero-content {
+				max-width: 90%;
+			}
+		}
+
+		@media (max-width: 768px) {
+			.mobile-menu-toggle {
+				display: block;
+			}
+
+			.menu {
+				position: fixed;
+				top: 70px;
+				left: -100%;
+				width: 80%;
+				height: calc(100vh - 70px);
+				background: var(--white);
+				flex-direction: column;
+				align-items: flex-start;
+				padding: 2rem;
+				transition: left 0.3s;
+				box-shadow: 5px 0 15px rgba(0,0,0,0.1);
+				overflow-y: auto;
+			}
+
+			.menu.active {
+				left: 0;
+			}
+
+			.menu > li {
+				width: 100%;
+			}
+
+			.dropdown-menu {
+				position: static;
+				opacity: 1;
+				visibility: visible;
+				transform: none;
+				box-shadow: none;
+				padding: 0.5rem 0 0.5rem 1rem;
+				display: none;
+			}
+
+			.dropdown.active .dropdown-menu {
+				display: block;
+			}
+
+			.hero {
+				padding: 3rem 0;
+				min-height: auto;
+			}
+
+			.hero-content {
+				max-width: 100%;
+			}
+
+			.hero-actions {
+				justify-content: center;
+			}
+
+			.col-6 {
+				flex: 0 0 100%;
+				max-width: 100%;
+			}
+
+			.invest-row {
+				flex-direction: column;
+			}
+
+			.loans-features {
+				grid-template-columns: 1fr;
+			}
+
+			.news h2 {
+				font-size: 20px;
+			}
+
+			.news-marquee span {
+				font-size: 14px;
+			}
+
+			.footer-bottom {
+				flex-direction: column;
+				text-align: center;
+			}
+		}
+
+		@media (max-width: 576px) {
+			.logo img {
+				max-width: 200px;
+			}
+
+			.hero h1 {
+				font-size: 28px;
+			}
+
+			.hero-actions {
+				flex-direction: column;
+				gap: 1rem;
+			}
+
+			.hero-apps {
+				justify-content: center;
+			}
+
+			.service-grid {
+				grid-template-columns: 1fr;
+			}
+
+			.steps-grid {
+				grid-template-columns: 1fr;
+			}
+
+			.contact-grid {
+				grid-template-columns: 1fr;
+			}
+			
+			.news h2 {
+				font-size: 18px;
+				padding: 0.4rem 1rem;
+			}
+			
+			.news-marquee span {
+				font-size: 12px;
+			}
+		}
+	</style>
+</head>
+
+<body>
+	<header class="header">
+		<div class="container">
+			<nav class="nav">
+				<div class="logo">
+					<img src="./images/Whitecrust-Finance-1.jpg" alt="Whitecrust Finance Ltd">
+				</div>
+				<div class="mobile-menu-toggle">
+					<i class="fas fa-bars"></i>
+				</div>
+				<ul class="menu">
+					<li><a href="#home">Home</a></li>
+					<li class="dropdown">
+						<a href="#loans">Loans <i class="fas fa-chevron-down"></i></a>
+						<ul class="dropdown-menu">
+							<li>
+								<h4
+									style="padding: 0 1.5rem; margin: 0.5rem 0; font-size: 16px; background: #f2ec60; color: #2f2f2f; font-weight: 700;">
+									Personal Loans</h4>
+							</li>
+							<li><a href="#salary-advance">Salary Advance</a></li>
+							<li><a href="#education-loan">Education Loan</a></li>
+							<li><a href="#pay-my-rent">Pay My Rent</a></li>
+							<li><a href="#travel-loan">Travel Loan</a></li>
+							<li><a href="#public-sector">Public Sector Employee Loan</a></li>
+							<hr style="border: 1px solid rgba(0,0,0,0.1); margin: 0.5rem 1.5rem;">
+							<li>
+								<h4
+									style="padding: 0 1.5rem; margin: 0.5rem 0; font-size: 16px; background: #f2ec60; color: #2f2f2f; font-weight: 700;">
+									Business Loans</h4>
+							</li>
+							<li><a href="#invoice-discounting">Invoice Discounting</a></li>
+							<li><a href="#lpo-finance">LPO Finance</a></li>
+							<li><a href="#working-capital">Working Capital Finance</a></li>
+							<li><a href="#import-duty">Import Duty Finance</a></li>
+							<li><a href="#asset-finance">Asset Finance Loans</a></li>
+						</ul>
+					</li>
+					<li class="dropdown">
+						<a href="#invest">Invest <i class="fas fa-chevron-down"></i></a>
+						<ul class="dropdown-menu">
+							<li>
+								<h4
+									style="padding: 0 1.5rem; margin: 0.5rem 0; font-size: 16px; background: #f2ec60; color: #2f2f2f; font-weight: 700;">
+									Investment Options</h4>
+							</li>
+							<li><a href="#hiyield">Hiyield Investment Coupon</a></li>
+							<li><a href="#relief">Relief Target Investment</a></li>
+							<li><a href="#early-starters">Early Starters Target Investment</a></li>
+							<li><a href="#vacay">Vacay Investment Plan</a></li>
+							<li><a href="#freestyle">Freestyle Target Investment</a></li>
+							<li><a href="#senior">Senior Citizen Investment Account</a></li>
+						</ul>
+					</li>
+					<li><a href="#advisory">Advisory Services</a></li>
+					<li class="dropdown">
+						<a href="#about">About Us <i class="fas fa-chevron-down"></i></a>
+						<ul class="dropdown-menu">
+							<li><a href="#company">Our Company</a></li>
+							<li><a href="#board">Board of Directors</a></li>
+							<li><a href="#team">Management Team</a></li>
+							<li><a href="#career">Career & Vacancies</a></li>
+							<li><a href="#news">News Blog & Press Releases</a></li>
+						</ul>
+					</li>
+					<li><a href="#contact">Contact</a></li>
+				</ul>
+				<a href="#signup" class="btn-primary">Sign Up <i class="fas fa-user-plus"></i></a>
+			</nav>
+		</div>
+	</header>
+
+	<section id="home" class="hero">
+		<div class="container">
+			<div class="hero-content">
+				<div class="subtitle">Personal Loans, <a href="#personal" style="color: var(--white);">Business Loans</a> & <a href="#invest" style="color: var(--white);">Investments</a> Opportunities</div>
+				<div class="rotator" id="keyword-rotator">Pay My Rent Loan</div>
+				<h1>Empower your financial journey with</h1>
+				<h1>Whitecrust</h1>
+				<h1>Finance Ltd.</h1>
+				<p class="hero-desc">Access quick and affordable <strong><a href="#personal" style="color: var(--white);">Personal
+							Loans</a></strong>, <a href="#business" style="color: var(--white);"><strong>Business Loans</strong></a> & <strong><a href="#invest" style="color: var(--white);">Investments</a></strong> Opportunities!</p>
+				<div class="hero-actions">
+					<a href="#register" class="btn-primary">Register <i class="fas fa-arrow-right"></i></a>
+					<div class="hero-apps">
+						<a href="#"><img src="./images/play-store-300x90-1.png" alt="Google Play"></a>
+						<a href="#"><img src="./images/app-store-300x89-1.png" alt="App Store"></a>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="hero-carousel">
+			<div class="hero-carousel-inner" id="hero-carousel">
+				<div class="hero-carousel-item" style="background-image: url('./images/Banner-1.jpg');"></div>
+				<div class="hero-carousel-item" style="background-image: url('./images/Banner-2.jpg');"></div>
+				<div class="hero-carousel-item" style="background-image: url('https://whitecrustfinance.com/wp-content/uploads/2024/10/Banner-3.jpg');"></div>
+				<div class="hero-carousel-item" style="background-image: url('./images/Whitecrust-2.jpg');"></div>
+				<div class="hero-carousel-item" style="background-image: url('./images/Whitecrust-1.jpg');"></div>
+			</div>
+		</div>
+	</section>
+
+	<section class="news">
+		<div class="container">
+			<div class="news-header">
+				<h2>In The News</h2>
+			</div>
+			<div class="news-marquee-container">
+				<div class="news-marquee">
+					<span class="dot"></span>
+					<span>Whitecrust Investment Launches New Mobile App to Boost Financial Services</span>
+					<span class="dot"></span>
+					<span><strong>Available for download</strong> on Google Play & App Store.</span>
+					<span class="dot"></span>
+					<span><strong>Make Loan Applications</strong> & repayment management.</span>
+					<span class="dot"></span>
+					<span><strong>Check account balance</strong> & account statement.</span>
+					<span class="dot"></span>
+					<span><strong>Pay Bills,</strong> e.g. DSTv, GoTv, PHCN, etc.</span>
+					<span class="dot"></span>
+					<span><strong>Buy Data & Airtime</strong> for all Networks.</span>
+					<span class="dot"></span>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="services">
+		<div class="container">
+			<h2>Our smart financial services</h2>
+			<p class="subtitle">Our goal is to make your life easier, providing simple & flexible financial products that are tailored for you.</p>
+			<div class="service-grid">
+				<div class="service-card" style="background-image: url('./images/Banking-App-2.jpg');">
+					<h3>Personal Loans</h3>
+				</div>
+				<div class="service-card" style="background-image: url('./images/Business-Loans-1.jpg');">
+					<h3>Business Loans</h3>
+				</div>
+				<div class="service-card" style="background-image: url('./images/Investment-2-1.jpg');">
+					<h3>Investments</h3>
+				</div>
+			</div>
+			<div style="text-align: center; margin-top: 2rem;">
+				<a href="https://www.youtube.com/watch?v=SzsDrQs2p04" class="btn-primary"
+					style="background: transparent; color: var(--primary); border: 2px solid var(--primary);">
+					<i class="fas fa-play" style="margin-right: 0.5rem;"></i> Click to watch Full Video
+				</a>
+			</div>
+		</div>
+	</section>
+
+	<section id="loans" class="loans">
+		<div class="container">
+			<h2>NEED LOANS?</h2>
+			<p class="rotator" id="loans-rotator">Pay My Rent Loan</p>
+			<h2 style="text-align: center;">Instant loans now available to public sector employees</h2>
+			<p style="text-align: center; margin-bottom: 3rem;">We offer financial support to individuals, small and medium enterprises with easy, fast and flexible access to personal loans & business working capital.</p>
+			<div class="loans-features">
+				<div class="feature"><i class="fas fa-angle-right"></i> Fast Business Loans</div>
+				<div class="feature"><i class="fas fa-angle-right"></i> Competitive Interest Rates</div>
+				<div class="feature"><i class="fas fa-angle-right"></i> Low Transaction Fees</div>
+				<div class="feature"><i class="fas fa-angle-right"></i> Flexible Repayment Plan</div>
+			</div>
+			<div style="text-align: center; margin-top: 2rem;">
+				<a href="https://account.whitecrustng.org/login" class="btn-primary">Apply for loan <i class="fas fa-arrow-right"></i></a>
+			</div>
+			<div class="row" style="margin-top: 3rem; justify-content: center;">
+				<div class="col-6" style="text-align: center;">
+					<img src="./images/Reliance-MFBank-5.jpg" alt="Bank Image" style="width: 100%; border-radius: 5px;">
+				</div>
+				<div class="col-6" style="text-align: center;">
+					<img src="./images/Reliance-MFBank-2.jpg" alt="Bank Image" style="width: 100%; border-radius: 5px;">
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="invest-section">
+		<div class="container">
+			<div class="invest-row">
+				<div class="col-6">
+					<img src="./images/Lets-help-you-secure-the-bag-1.jpg" alt="Secure the Bag" style="width: 100%; border-radius: 10px;">
+				</div>
+				<div class="col-6">
+					<h6>Invest with us</h6>
+					<h2>Let's help you secure the bag</h2>
+					<p>Thinking of how to grow your saving in the short term or you are investing cash for the future? Explore a range of investment offerings curated just for you.</p>
+					<a href="#investments" class="btn-primary" style="background: var(--white); color: var(--primary);">Get started <i class="fas fa-user-plus"></i></a>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="steps-section services">
+		<div class="container">
+			<h2>Begin investing with these simple steps</h2>
+			<div class="steps-grid">
+				<div class="step">
+					<div class="step-number">1</div>
+					<h3>Download the app</h3>
+					<p>Begin by downloading Whitecrust app from Google Play Store or App Store.</p>
+				</div>
+				<div class="step">
+					<div class="step-number">2</div>
+					<h3>Register</h3>
+					<p>Click 'Register' and enter your personal details to create an account.</p>
+				</div>
+				<div class="step">
+					<div class="step-number">3</div>
+					<h3>Fund wallet</h3>
+					<p>Fund your wallet using a debit card from any bank or online transfer.</p>
+				</div>
+				<div class="step">
+					<div class="step-number">4</div>
+					<h3>Make an Investment</h3>
+					<p>Select the investment option you'd like and enter an amount to invest.</p>
+				</div>
+			</div>
+			<div style="text-align: center; margin-top: 2rem;">
+				<div class="hero-apps">
+					<a href="#"><img src="./images/play-store-300x90-1.png" alt="Google Play"></a>
+					<a href="#"><img src="./images/app-store-300x89-1.png" alt="App Store"></a>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section id="contact" class="contact-section">
+		<div class="container">
+			<h2>Access to easy finance!</h2>
+			<p style="text-align: center; max-width: 600px; margin: 0 auto 3rem;">We are focused on more than loans & investment, we help you navigate your finances and provide expert services for a brighter future.</p>
+			<div class="contact-grid">
+				<div class="contact-item">
+					<i class="fas fa-envelope-open-text"></i>
+					<h3>Send an Email</h3>
+					<p>info@whitecrustfinance.com</p>
+				</div>
+				<div class="contact-item">
+					<i class="fas fa-headset"></i>
+					<h3>Speak with Us</h3>
+					<p>+234-702-619-8185</p>
+				</div>
+				<div class="contact-item">
+					<i class="fas fa-map-marker-alt"></i>
+					<h3>Locate Us</h3>
+					<p>#402, Ikorodu Road, Ojota, Lagos, Nigeria.</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<footer class="footer">
+		<div class="container">
+			<div class="footer-grid">
+				<div>
+					<h3>Personal Loans</h3>
+					<ul>
+						<li><a href="#salary-advance">Salary Advance</a></li>
+						<li><a href#="#education-loan">Education Loan</a></li>
+						<li><a href="#pay-my-rent">Pay My Rent</a></li>
+						<li><a href="#travel-loan">Travel Loan</a></li>
+						<li><a href="#public-sector">Public Sector Employee Loan</a></li>
+					</ul>
+				</div>
+				<div>
+					<h3>Business Loans</h3>
+					<ul>
+						<li><a href="#invoice-discounting">Invoice Discounting</a></li>
+						<li><a href="#lpo-finance">LPO Finance</a></li>
+						<li><a href="#working-capital">Working Capital Finance</a></li>
+						<li><a href="#import-duty">Import Duty Finance</a></li>
+						<li><a href="#asset-finance">Asset Finance Loans</a></li>
+					</ul>
+				</div>
+				<div>
+					<h3>Investment Options</h3>
+					<ul>
+						<li><a href="#hiyield">Hiyield Investment Coupon</a></li>
+						<li><a href="#relief-target">Relief Target Investment</a></li>
+						<li><a href="#early-starters">Early Starters Target Investment</a></li>
+						<li><a href="#vacay-plan">Vacay Investment Plan</a></li>
+						<li><a href="#freestyle">Freestyle Target Investment</a></li>
+						<li><a href="#senior-citizen">Senior Citizen Investment Account</a></li>
+					</ul>
+				</div>
+				<div>
+					<h3>Quick Links</h3>
+					<ul>
+						<li><a href="#our-company">Our Company</a></li>
+						<li><a href="#board-of-directors">Board of Directors</a></li>
+						<li><a href="#management-team">Management Team</a></li>
+						<li><a href="#news-blog">News Blog & Press Releases</a></li>
+						<li><a href="#career-vacancies">Career & Vacancies</a></li>
+					</ul>
+				</div>
+			</div>
+			<div style="text-align: center; margin-bottom: 1rem;">
+				<img src="./images/CBN-NDIC.webp" alt="CBN NDIC" style="max-width: 200px;">
+			</div>
+			<div class="social-icons">
+				<a href="https://web.facebook.com/whitecrustinvestment"><i class="fab fa-facebook"></i></a>
+				<a href="https://x.com/whitecrust_"><i class="fab fa-twitter"></i></a>
+				<a href="https://www.instagram.com/whitecrustinvestment/"><i class="fab fa-instagram"></i></a>
+				<a href="https://ng.linkedin.com/company/whitecrustinvestment"><i class="fab fa-linkedin"></i></a>
+			</div>
+			<div class="footer-bottom">
+				<p>&copy;2020-2025 Whitecrust Finance Ltd | All Rights Reserved.</p>
+				<p><a href="#privacy">Privacy Policy</a> | <a href="#terms">Terms & Condition</a></p>
+			</div>
+		</div>
+	</footer>
+
+	<script>
+		// Mobile menu toggle
+		const menuToggle = document.querySelector('.mobile-menu-toggle');
+		const menu = document.querySelector('.menu');
+		
+		menuToggle.addEventListener('click', () => {
+			menu.classList.toggle('active');
+			menuToggle.querySelector('i').classList.toggle('fa-bars');
+			menuToggle.querySelector('i').classList.toggle('fa-times');
+		});
+		
+		// Mobile dropdowns
+		document.querySelectorAll('.dropdown > a').forEach(dropdown => {
+			dropdown.addEventListener('click', function(e) {
+				if (window.innerWidth <= 768) {
+					e.preventDefault();
+					this.parentElement.classList.toggle('active');
+				}
+			});
+		});
+		
+		// Keyword rotator for hero
+		const keywords = ['Pay My Rent Loan', 'Invoice Discounting & Import Duty Finance', 'Salary Advance Loan', 'LPO Finance & Working Capital', 'Education Loan', 'Travel Loan'];
+		let keywordIndex = 0;
+		const rotator = document.getElementById('keyword-rotator');
+		const loansRotator = document.getElementById('loans-rotator');
+		
+		function rotateKeywords() {
+			rotator.textContent = keywords[keywordIndex];
+			loansRotator.textContent = keywords[keywordIndex];
+			keywordIndex = (keywordIndex + 1) % keywords.length;
+		}
+		
+		setInterval(rotateKeywords, 2000);
+		rotateKeywords(); // Initialize
+
+		// Hero carousel
+		let heroCurrent = 0;
+		const heroSlides = document.querySelectorAll('.hero-carousel-item');
+		const heroCarousel = document.querySelector('.hero-carousel-inner');
+		
+		function rotateHero() {
+			heroCurrent = (heroCurrent + 1) % heroSlides.length;
+			heroCarousel.style.transform = `translateX(-${heroCurrent * 100}%)`;
+		}
+		
+		// Set initial active slide
+		heroSlides[0].classList.add('active');
+		
+		// Set interval for carousel
+		setInterval(rotateHero, 4000);
+
+		// Smooth scrolling for anchor links
+		document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+			anchor.addEventListener('click', function (e) {
+				e.preventDefault();
+				const targetId = this.getAttribute('href');
+				if (targetId === '#') return;
+				
+				const targetElement = document.querySelector(targetId);
+				if (targetElement) {
+					targetElement.scrollIntoView({
+						behavior: 'smooth'
+					});
+					
+					// Close mobile menu if open
+					if (menu.classList.contains('active')) {
+						menu.classList.remove('active');
+						menuToggle.querySelector('i').classList.add('fa-bars');
+						menuToggle.querySelector('i').classList.remove('fa-times');
+					}
+				}
+			});
+		});
+	</script>
+</body>
+
+</html>
